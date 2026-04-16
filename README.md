@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Benjamin Peres
 
-### 🚀 Backend Developer | DevOps Enthusiast | Systems Engineering Student
+### 🚀 Backend Developer | Data & Automation Enthusiast | Systems Engineering Student
 
-I’m a soon-to-graduate Information Systems Engineering student from UTN FRLP (April 2026 🎓), with hands-on experience in backend development, automation, and data extraction.
+I’m a soon-to-graduate Information Systems Engineering student from UTN FRLP (April 2026 🎓), with hands-on experience in backend development, data extraction, and automation.
 
-Currently working as a research intern at LINES - UTN, where I develop automated scraping systems using Python, Playwright, and BeautifulSoup.
+Currently working as a research intern at LINES - UTN, where I develop automated scraping systems using Python, Playwright, and BeautifulSoup to collect and process data efficiently.
 
-I’m passionate about building reliable backend systems, improving processes through automation, and continuously learning about DevOps and scalable architectures.
+I’m passionate about building reliable backend systems, designing data pipelines, and automating processes to turn raw data into valuable insights.
 
 ---
 
@@ -18,14 +18,15 @@ I’m passionate about building reliable backend systems, improving processes th
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-### 🤖 Automation & Scraping
+### 📊 Data & Automation
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-000000?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
-### ☁️ DevOps & Cloud
+### ☁️ Tools & DevOps Basics
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
 ### 🗄️ Databases
@@ -34,7 +35,7 @@ I’m passionate about building reliable backend systems, improving processes th
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### 📱 Mobile Development
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React_Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 ---
@@ -42,24 +43,28 @@ I’m passionate about building reliable backend systems, improving processes th
 ## 💼 Experience
 
 **LINES - UTN (Research Intern)**  
-- Developed automated scraping systems using Python  
-- Worked with Playwright and BeautifulSoup for data extraction  
-- Focused on reliability and scalability of data pipelines  
+- Built automated scraping pipelines using Python  
+- Extracted and processed data from dynamic websites  
+- Focused on data reliability, automation, and efficiency  
+
+**IPS (Instituto de Previsión Social)**  
+- Worked with administrative and information systems handling large volumes of data  
+- Performed data validation and ensured consistency across records  
+- Gained experience with structured processes and real-world system workflows  
+- Improved efficiency in repetitive tasks through process organization  
 
 ---
 
 ## 🚀 Projects
 
 🔹 **Pharmacy & Restaurant Finder App**  
-Mobile app built with React Native that shows nearby locations based on user position, integrating maps and external APIs.
+Mobile app with geolocation and APIs to display nearby places on a map.
 
-🔹 **Scraping Automation System**  
-Backend system for automated data collection and processing using Python and browser automation tools.
+🔹 **Scraping & Data Pipeline System**  
+Automated system for extracting, transforming, and storing data from web sources.
 
 🔹 **Android Apps (Kotlin/Java)**  
-- Authentication system  
-- Data management with SQLite and Room  
-- Multi-screen applications with persistent storage  
+Apps with authentication, local databases, and multi-screen architecture.
 
 ---
 
@@ -81,9 +86,9 @@ Backend system for automated data collection and processing using Python and bro
 ## ⚡ About Me
 
 - 🎓 Graduating in April 2026  
-- 💡 Interested in Backend, DevOps, and Automation  
-- 📈 Always looking to improve and learn new technologies  
-- ⚽ Football & gym enthusiast  
+- 📊 Interested in Data Engineering & Backend Development  
+- 🤖 Passionate about automation and scraping  
+- ⚽ Football & gym  
 
 ---
 
